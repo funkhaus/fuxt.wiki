@@ -9,4 +9,4 @@ GraphQL Schemas:
 *  All Meta fields (Look into plugin)
 *  Shortcodes
 *  Attachment srcset?
-* * Will probably need to write filter to expose srcset to graphql api
+  * Will probably need to write filter to expose srcset to graphql api
