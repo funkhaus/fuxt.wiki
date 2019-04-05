@@ -23,3 +23,6 @@ Vue:
 
 Webpack config:
 * Vendor prefix css
+
+Fun:
+* Add steez (add fun studd in console or html head?)
