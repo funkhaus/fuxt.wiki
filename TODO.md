@@ -26,3 +26,6 @@ Webpack config:
 
 Fun:
 * Add steez (add fun studd in console or html head?)
+
+Commonly used npm packages:
+* sanitize-html - parse html for specific tags and attributes
