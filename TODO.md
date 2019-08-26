@@ -28,4 +28,4 @@ Fun:
 * Add steez (add fun studd in console or html head?)
 
 Common npm packages:
-* sanitize-html - parse html for specific tags and attributes
+* sanitize-html - parse html by specific tags and attributes
