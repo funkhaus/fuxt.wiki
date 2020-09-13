@@ -1,1 +1,1 @@
-Welcome to the StackHaus-Frontend wiki!
+Welcome to the fuxt wiki!
