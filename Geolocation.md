@@ -1,5 +1,7 @@
 How to enable and use the built in Geo Location features.
 
+First thing to note is, that almost always you want to organize a site around "regions" not countries. And these regions are generally programmer-defined, so this plugin is built to allow the programmer to define what "regions" the site needs, and then place users from specific countries in those regions.
+
 ## 1. Set IP Stack API key
 
 In the `.env` file, set the IP Stack API key. It is saved in 1Password.
