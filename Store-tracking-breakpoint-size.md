@@ -1,0 +1,1 @@
+`~/layouts/default.vue` will do some basic width detection and set `$store.state.breakpoint`. You can customize this if needed.
