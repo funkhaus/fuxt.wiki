@@ -7,4 +7,4 @@ A: This is usually because the site's DNS was updated, which happens when a site
 
 Q: Why am I getting an error that `$graphql.request is not a function`?
 
-A: This is because the grapqhql client updated the syntax in newer versions.  IN your nuxt config you'll need to update the graphql settings, and update `$graphql.request` to `$graphql.default.request` in your pages.
+A: This is because the grapqhql client updated the syntax in newer versions. In your nuxt config you'll need to update the graphql settings, and update `$graphql.request` to `$graphql.default.request` in your pages.
