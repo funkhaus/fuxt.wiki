@@ -2,7 +2,7 @@ The fuxt stack is setup to work well with [ACF Custom Blocks](https://www.advanc
 
 The Missing Pieces frontend and backend is a good reference to look at for this.
 
-## Enable custom blocks 
+## 1. Enable custom blocks 
 
 At the bottom of the `/blocks/register-blocks.php` fill uncomment this line:
 
@@ -10,7 +10,7 @@ At the bottom of the `/blocks/register-blocks.php` fill uncomment this line:
 // add_action('acf/init', 'fuxt_custom_blocks');
 ```
 
-## Register Block
+## 2. Register Block
 
 You can do that in fuxt-backend (/blocks/register-blocks.php). You'll see some examples in there already. 
 
@@ -18,15 +18,15 @@ Be sure to set a good icon, you use the name from [WordPress dashicon set](https
 
 This is [a must read](https://www.advancedcustomfields.com/resources/acf_register_block_type/).
 
-## Create ACF field group
+## 3. Create ACF field group
 
 In WordPress, create a field group. We recommend calling it "Block - {block name}. Then set the location as Form > Block. Be sure to select "Show in GraphQL". You don't need to se the GraphQL types manually. The default works.
 
-## Refresh Block cache
+## 4. Refresh Block cache
 
 In WordPress, go to the Gutenberg settings and click the "Update block registry" button.
 
-## Create backend PHP template and styles
+## 5. Create backend PHP template and styles
 
 In the fuxt-backend theme, you should create a new folder in `/blocks/{block-name}/` and add a `block.php` and `block.css` file. See the examples on what these can be built to do. The "credit" block is a good one to start with as it's simple.
 
@@ -34,7 +34,7 @@ Note the way the `class` is always added to the template.
 
 This is [a helpful read](https://www.advancedcustomfields.com/resources/get_field/).
 
-## Add GQL to frontend
+## 6. Add GQL to frontend
 
 You'll want to add the GQL fields to your `/gql/fragments/GutenbergBlocks.gql` file. It will be similar to this. 
 
@@ -82,6 +82,6 @@ components: {
 }
 ```
  
-## Build your Vue template
+## 7. Build your Vue template
 
 Build your template as you normally would. The ACF fields will be props.
