@@ -57,6 +57,7 @@ Note the `fields` alias is important, this will ensure your fields get mapped to
 
 At the top of the `GutenbergBlocks.gql` file you'll then want to use your fragment, like this:
 
+```
 fragment GutenbergBlocks on BlockEditorContentNode {
     blocks {
         name
@@ -69,7 +70,8 @@ fragment GutenbergBlocks on BlockEditorContentNode {
        ...CreditBlock
     }
 }
- 
+```
+
 If you want your block to be used in the Columns blocks, then be sure to add your fragment to the `fragment ColumnBlock` you'll find in the `GutenbergBlocks.gql` file as well.
 
 ## Import new component
