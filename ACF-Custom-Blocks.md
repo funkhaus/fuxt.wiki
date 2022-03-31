@@ -20,7 +20,7 @@ This is [a must read](https://www.advancedcustomfields.com/resources/acf_registe
 
 ## 3. Create ACF field group
 
-In WordPress, create a field group. We recommend calling it "Block - {block name}. Then set the location as Block = {block name}. Be sure to select "Show in GraphQL". You don't need to se the GraphQL types manually. The default works.
+In WordPress, create a field group. We recommend calling it "Block - {block name}. Then set the location as Block = {block name}. Be sure to select "Show in GraphQL". You don't need to set the GraphQL types manually. The default works.
 
 ## 4. Refresh Block cache
 
