@@ -28,6 +28,8 @@ In WordPress, go to the Gutenberg settings and click the "Update block registry"
 
 ## 5. Create backend PHP template and styles
 
+This step is how you create the visual editor that will be used to add your custom component in the backend, ie how images will be added to a component that uses images, or how specific text fields will be required. If you don't need control over this, you can add `'mode' => 'edit'` to where you are registering your block and it will be the default experience. Read on to make a more custom experience.
+
 In the fuxt-backend theme, you should create a new folder in `/blocks/{block-name}/` and add a `block.php` and `block.css` file. See the examples on what these can be built to do. The "credit" block is a good one to start with as it's simple.
 
 Note the way the `class` is always added to the template.
