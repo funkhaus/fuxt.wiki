@@ -4,6 +4,7 @@ You can use the built in Proxy endpoint to send a request from the frontend, via
 
 1. Be sure to add the Proxy Settings ACF fields found in `acf/proxy-settings.json`
 1. Under the `Proxy Settings` options page, add in the API providers you want to proxy.
+    1.  The `name` is used in the frontend util function, so remember that as they need to match.
 
 ## Using Frontend utility function
 
