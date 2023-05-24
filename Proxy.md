@@ -6,7 +6,7 @@ You can use the built in Proxy endpoint to send a request from the frontend, via
 1. Under the `Proxy Settings` options page, add in the API providers you want to proxy.
     1.  The `name` is used in the frontend util function, so remember that as they need to match.
 
-## Using Frontend utility function
+## Frontend functions
 
 There is a function in `util/proxyFetch.js` that you can import and use. It works similar to the regular JS [fetch()](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) function, except it adds some custom Headers that connect with the WordPress proxy to add in your private Auth keys.
 
@@ -35,3 +35,7 @@ For example:
         }
     }
 ```
+
+## Notes
+
+By default, the function builds out the backend URL based on your `GQL_ENDPOINT` ENV, but you can manually override that using a `PROXY_BASE_URL` if you need.
